@@ -1,5 +1,7 @@
 # app_template
 
+[简体中文](README.md) | **English**
+
 GMSSH micro-app template repository. **Each branch is one complete micro-app** (frontend + backend + packaging). No nested directories at the branch root.
 
 > Part of the **GMSSH (极目桌面) ecosystem** · Website <https://www.gm.cn> · Docs <https://doc.gm.cn> · Community <https://hub.gm.cn>
