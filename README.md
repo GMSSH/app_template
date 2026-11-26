@@ -1,4 +1,5 @@
 # app_template
+> **GMSSH（极目桌面）生态** · 官网 <https://www.gm.cn> · 文档 <https://doc.gm.cn> · 社区 <https://hub.gm.cn>
 
 GMSSH 微应用模板仓库。**每个微应用一个分支**，分支根目录直接放该应用的完整代码（前端 + 后端 + 打包脚本），不做嵌套目录。
 
@@ -10,6 +11,8 @@ GMSSH 微应用模板仓库。**每个微应用一个分支**，分支根目录�
 | [systemScore](../../tree/systemScore) | 系统跑分 | `frontend/` + `backend/` | 一键跑分，输出 CPU 单核/多核、内存、磁盘、持续负载 5 个维度的综合性能分（满分 10000） |
 | [sshFootprint](../../tree/sshFootprint) | SSH 安全足迹 | `web/` + `backend/` | 只读统计本机 SSH 认证活动：失败/成功次数、时间分布、可疑来源 IP 排行，附原始日志取证 |
 | [attackRadar](../../tree/attackRadar) | 攻击雷达 | `web/` + `backend/` | 3D 地球 / 2D 平面双视图展示本机被攻击态势；另接 Cloudflare Radar 展示全球攻击热区与路径 |
+| [domainToolbox](../../tree/domainToolbox) | 域名工具箱 | `web/` + `backend/` | 输入域名跑 9 项真实网络检测（注册信息/DNS/多源DNS/访问/SSL/端口/跳转链/邮件/DNSSEC），中心辐射拓扑展示，全程只读 |
+| [webmasterToolbox](../../tree/webmasterToolbox) | 站长百宝箱 | `web/` + `backend/` | 站长运维检测合集（DNS/Ping/端口/证书/WHOIS）+ 文本小工具（JSON/Base64/哈希/时间戳），全部真实数据 |
 
 ## 通用约定
 
