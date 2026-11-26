@@ -1,4 +1,6 @@
 # app_template
+
+**简体中文** | [English](README.en.md)
 > **GMSSH（极目桌面）生态** · 官网 <https://www.gm.cn> · 文档 <https://doc.gm.cn> · 社区 <https://hub.gm.cn>
 
 GMSSH 微应用模板仓库。**每个微应用一个分支**，分支根目录直接放该应用的完整代码（前端 + 后端 + 打包脚本），不做嵌套目录。
